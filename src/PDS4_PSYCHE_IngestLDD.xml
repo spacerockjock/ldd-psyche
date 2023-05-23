@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model
+    href="https://pds.nasa.gov/pds4/pds/v1/PDS4_PDS_1E00.sch"
+    schematypens="http://purl.oclc.org/dsdl/schematron"?>
+
+<Ingest_LDD xmlns="http://pds.nasa.gov/pds4/pds/v1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://pds.nasa.gov/pds4/pds/v1 https://pds.nasa.gov/pds4/pds/v1/PDS4_PDS_1E00.xsd">
+  
+  <name>Psyche Mission Dictionary</name>
+  <ldd_version_id>1.0.0.0</ldd_version_id>
+  <dictionary_type>Mission</dictionary_type>
+  <full_name>Ernest Cisneros</full_name>
+  <steward_id>eciseros</steward_id>
+  <namespace_id>psyche</namespace_id>
+  <comment>
+    The Psyche mission dictionary contains classes and attributes specific to
+    the Psyche mission and its instruments.
+    
+    Psyche version 1.0.0.0 
+    PDS Build 1.17.0.0
+    LDDTool version 13.0.2
+    
+    Built with LDDTool -plJ  PDS4_PSYCHE_IngestLDD.xml
+     
+  2022-02-11 Intial version of the mission dictionary, compiled for the
+             pre-flight PDS peer review.
+  </comment>
+  <last_modification_date_time>2022-02-11T21:49:52Z</last_modification_date_time>
+
+<!-- Begin definitions of attributes in the Mars 2020 Mission Data Dictionary. -->
+
+  <DD_Attribute>
+    <name>mission_phase_name</name>
+    <version_id>1.0</version_id>
+    <local_identifier>psyche.mission_phase_name</local_identifier>
+    <nillable_flag>false</nillable_flag>
+    <submitter_name>Ernest Cisneros</submitter_name>
+    <definition>The mission_phase_name identifies a time period within the mission.</definition>
+    <DD_Value_Domain>
+      <enumeration_flag>true</enumeration_flag>
+      <value_data_type>ASCII_Short_String_Preserved</value_data_type>
+      <DD_Permissible_Value>
+        <value>Test</value>
+        <value_meaning> The Test mission phase is used as a placeholder for
+         mission_phase_name value, used for testing data products.
+        </value_meaning>
+      </DD_Permissible_Value>
+      <DD_Permissible_Value>
+        <value>Preflight</value>
+        <value_meaning> The Preflight mission phase is cover all development
+         time prior to launch, and excluding the ATLO time period.
+        </value_meaning>
+      </DD_Permissible_Value>
+      <DD_Permissible_Value>
+        <value>ATLO</value> 
+        <value_meaning> The ATLO (Assembly, Test, and Launch Operations) is
+         the time period when spacecraft and instruments are assembled and
+         tested, using flight hardware.
+        </value_meaning>
+      </DD_Permissible_Value>
+      <DD_Permissible_Value>
+        <value>Launch</value>
+        <value_meaning> The Launch phase refers to the time period beginning
+         with the laynch of the Psyche spacecraft, aboard a Falcon 9 Heavy
+         lift launch vehicle, until the beginning of the spacecraft initial
+         checkout period.
+        </value_meaning>
+      </DD_Permissible_Value>
+      <DD_Permissible_Value>
+        <value>Initial Checkout</value>
+        <value_meaning> The Initial Checkout phase refers to the time period
+         post Launch phase, and lasting until the spacecraft is ready to begin
+         its first portion of the cruise to Mars.
+        </value_meaning>
+      </DD_Permissible_Value>
+      <DD_Permissible_Value>
+        <value>Cruise 1</value>
+        <value_meaning> The Cruise 1 phase refers to the time period starting
+         after the Initial Checkout phase is complete.
+        </value_meaning>
+      </DD_Permissible_Value>
+      <DD_Permissible_Value>
+        <value>Mars Gravity Assist</value>
+        <value_meaning> The Mars Gravity Assist (MGA) phase refers to the time
+         period when the spacecraft is performing a gravity assist manuver
+         using the Mars gravitaional field. 
+        </value_meaning>
+      </DD_Permissible_Value>
+      <DD_Permissible_Value>
+        <value>Cruise 2</value>
+        <value_meaning> The Cruise 2 phase refers to the time period starting
+         post-MGA and lasting until the beginning of the Approach phase.
+        </value_meaning>
+      </DD_Permissible_Value>
+      <DD_Permissible_Value>
+        <value>Approach</value>
+        <value_meaning> The Approach phase refers to the time period starting
+         a 100 days prior to the capture of the Psyche spacecraft at 16 Psyche.
+        </value_meaning>
+      </DD_Permissible_Value>
+      <DD_Permissible_Value>
+        <value>Orbit A</value>
+        <value_meaning> The Orbit A phase refers to the time period starting
+         at the end of the Approach phase (and capture at 16 Psyche), until
+         the burn to initiate the transfer to the next orbit.
+        </value_meaning>
+      </DD_Permissible_Value>
+      <DD_Permissible_Value>
+        <value>Orbit Transfer A-to-B</value>
+        <value_meaning> The Orbit Transfer A-to-B phase refers to the time
+         period starting at the end of Orbit A operations, and lasting until
+         Orbit B configuration is achieved.
+        </value_meaning>
+      </DD_Permissible_Value>
+      <DD_Permissible_Value>
+        <value>Orbit B</value>
+        <value_meaning> The Orbit B phase refers to the time period starting
+         at the end of the Orbit Tranfer A-to-B period, until the burn to
+         initiate the transfer to the next orbit.
+        </value_meaning>
+      </DD_Permissible_Value>
+      <DD_Permissible_Value>
+        <value>Orbit Transfer B-to-C</value>
+        <value_meaning> The Orbit Transfer B-to-C phase refers to the time
+         period starting at the end of Orbit B operations, and lasting until
+         Orbit C configuration is achieved.
+        </value_meaning>
+      </DD_Permissible_Value>
+      <DD_Permissible_Value>
+        <value>Orbit C</value>
+        <value_meaning> The Orbit C phase refers to the time period starting
+         at the end of the Orbit Tranfer B-to-C period, until the burn to
+         initiate the transfer to the next orbit.
+        </value_meaning>
+      </DD_Permissible_Value>
+      <DD_Permissible_Value>
+        <value>Orbit Transfer C-to-D</value>
+        <value_meaning> The Orbit Transfer C-to-D phase refers to the time
+         period starting at the end of Orbit C operations, and lasting until
+         Orbit D configuration is achieved.
+        </value_meaning>
+      </DD_Permissible_Value>
+      <DD_Permissible_Value>
+        <value>Orbit D</value>
+        <value_meaning> The Orbit D phase refers to the time period starting
+         at the end of the Orbit Tranfer C-to-D period, until the end of orbital
+         operations.
+        </value_meaning>
+      </DD_Permissible_Value>
+    </DD_Value_Domain>
+  </DD_Attribute>
+  
+<!-- *** Begin Class Definitions *** -->
+
+  <DD_Class>
+    <name>Observation_Information</name>
+    <version_id>1.0</version_id>
+    <local_identifier>psyche.Observation_Information</local_identifier>
+    <submitter_name>Ernest Cisneros</submitter_name>
+    <definition>The Observation_Information class provides information about a
+     science observation.
+    </definition>
+    <element_flag>true</element_flag>
+    <DD_Association>
+      <identifier_reference>psyche.mission_phase_name</identifier_reference>
+      <reference_type>attribute_of</reference_type>
+      <minimum_occurrences>0</minimum_occurrences>
+      <maximum_occurrences>1</maximum_occurrences>
+    </DD_Association>
+  </DD_Class>
+  
+ <!-- *** Beginning of rule statements *** -->
+
+</Ingest_LDD>
