@@ -1,0 +1,323 @@
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document http://www.reportlab.com
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/Contents 12 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 11 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+5 0 obj
+<<
+/Contents 13 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 11 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+6 0 obj
+<<
+/Outlines 8 0 R /PageLabels 14 0 R /PageMode /UseNone /Pages 11 0 R /Type /Catalog
+>>
+endobj
+7 0 obj
+<<
+/Author () /CreationDate (D:20240319165246+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20240319165246+00'00') /Producer (ReportLab PDF Library - www.reportlab.com) 
+  /Subject (\(unspecified\)) /Title (Psyche Mission Local Data Dictionary Description Document) /Trapped /False
+>>
+endobj
+8 0 obj
+<<
+/Count 2 /First 9 0 R /Last 10 0 R /Type /Outlines
+>>
+endobj
+9 0 obj
+<<
+/Dest [ 4 0 R /XYZ 62.69291 665.0236 0 ] /Next 10 0 R /Parent 8 0 R /Title (Revision Log:)
+>>
+endobj
+10 0 obj
+<<
+/Dest [ 4 0 R /XYZ 62.69291 532.0236 0 ] /Parent 8 0 R /Prev 9 0 R /Title (Description:)
+>>
+endobj
+11 0 obj
+<<
+/Count 2 /Kids [ 4 0 R 5 0 R ] /Type /Pages
+>>
+endobj
+12 0 obj
+<<
+/Length 5540
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 62.69291 717.0236 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 28 Tm /F2 20 Tf 24 TL 54.88488 0 Td (Psyche Mission Local Data Dictionary) Tj T* 73.38 0 Td (Description Document) Tj T* -128.2649 0 Td ET
+Q
+Q
+q
+1 0 0 1 62.69291 701.0236 cm
+Q
+q
+1 0 0 1 62.69291 689.0236 cm
+q
+BT 1 0 0 1 0 2 Tm 12 TL /F2 10 Tf 0 0 0 rg (Version:) Tj /F1 10 Tf ( 0.1 \(draft\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 677.0236 cm
+q
+BT 1 0 0 1 0 2 Tm 12 TL /F2 10 Tf 0 0 0 rg (Revision Date:) Tj /F1 10 Tf ( 19 Mar 2024) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 677.0236 cm
+Q
+q
+1 0 0 1 62.69291 644.0236 cm
+q
+BT 1 0 0 1 0 3.5 Tm 21 TL /F2 17.5 Tf 0 0 0 rg (Revision Log:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 626.0236 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 10 Tf 12 TL (14 Feb 2022, 0.0 \(draft\), ECisneros) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 611.0236 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 0 2 Tm  T* ET
+q
+1 0 0 1 20 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 10 Tf 12 TL (Intial creation of the LDD description document, for preflight peer review of Psyche bundles.) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 595.0236 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 10 Tf 12 TL (18 Mar 2024, 0.3 \(draft\), ECisneros) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 544.0236 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 0 38 Tm  T* ET
+q
+1 0 0 1 20 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 38 Tm /F1 10 Tf 12 TL 6.078976 Tw (Enumerated the nineteen defined values for mission phase; added orbit_numner; added) Tj T* 0 Tw 2.991085 Tw (release_numner; added spacecraft clock start/stop; added spacecraft corrected clock start/stop;) Tj T* 0 Tw 1.789979 Tw (added spacecraft clock partition; added spacecraft fsw dictionary version; added spacecraft actve) Tj T* 0 Tw (flight computer.) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 511.0236 cm
+q
+BT 1 0 0 1 0 3.5 Tm 21 TL /F2 17.5 Tf 0 0 0 rg (Description:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 469.0236 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 10 Tf 12 TL 2.997126 Tw (The Psyche Mission Local Data Dictionary, also refered to as the Psyche mission dictionary, was) Tj T* 0 Tw 1.604269 Tw (developed to capture PDS4 classes specific to the the Psyche Mission. Development started in 2022,) Tj T* 0 Tw (based on the 1.17.0 PDS4 Information Model.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 451.0236 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 10 Tf 12 TL (Mission-wide Classes:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 433.0236 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 10 Tf 12 TL (The following ten \(10\) classes are defined for the Psyche Mission, within the LDD.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 391.0236 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 10 Tf 12 TL .616905 Tw (The mission_phase_name records the enumerated value corresponding to a discrete span of time within) Tj T* 0 Tw .844987 Tw (the mission, as denoted by the enumerated tag. The will correspond to the the time period when a data) Tj T* 0 Tw (product was acquired and downlinked.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 361.0236 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14 Tm /F1 10 Tf 12 TL 1.724269 Tw (The orbit_number records the orbit number, during orbital operations, on which this data product was) Tj T* 0 Tw (recorded.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 331.0236 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14 Tm /F1 10 Tf 12 TL .348651 Tw (The release_number records the bundle release number, an integer value that is incremented by one \(1\),) Tj T* 0 Tw (each time a delivery for this bundle \(or collection\) is made to the PDS.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 289.0236 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 10 Tf 12 TL 4.144147 Tw (The spacecraft_clock_start records the spacecraft clock \(SCLK\) start time for this data product.) Tj T* 0 Tw 2.054651 Tw (Conversion from SCLK to other time units can be performed using NAIF chronos command and the) Tj T* 0 Tw (appropriate set of mission NAIF kernels.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 247.0236 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 10 Tf 12 TL 4.235814 Tw (The spacecraft_clock_stop records the spacecraft clock \(SCLK\) stop time for this data product.) Tj T* 0 Tw 2.054651 Tw (Conversion from SCLK to other time units can be performed using NAIF chronos command and the) Tj T* 0 Tw (appropriate set of mission NAIF kernels.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 217.0236 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14 Tm /F1 10 Tf 12 TL 5.093307 Tw (The spacecraft_clock_start_corrected records the corrected spacecraft clock start value, usually) Tj T* 0 Tw (performed by the GDS after data is downlinked.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 187.0236 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14 Tm /F1 10 Tf 12 TL 5.215529 Tw (The spacecraft_clock_stop_corrected records the corrected spacecraft clock stop value, usually) Tj T* 0 Tw (performed by the GDS after data is downlinked.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 133.0236 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 38 Tm /F1 10 Tf 12 TL .096412 Tw (The spacecraft_clock_partition records if the spacecraft clock has been reset, such that a spacecraft clock) Tj T* 0 Tw -0.018765 Tw (\(SCLK\) may be duplicated in recorded telemetry or acquired data products. Value usually starts at zero \(0\)) Tj T* 0 Tw .014692 Tw (and is incremented by one \(1\) for every clock reset. This value is unaffected by routine clock adjustements) Tj T* 0 Tw (during flight operations, to correct for small clock drifts.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 103.0236 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14 Tm /F1 10 Tf 12 TL -0.10771 Tw (The spacecraft_fsw_dictionary_version records the string value of the flight software \(fsw\) dictionary in use) Tj T* 0 Tw (by the mission during data acquisition and downlink.) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+13 0 obj
+<<
+/Length 767
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 62.69291 729.0236 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 10 Tf 12 TL 2.994418 Tw (The spacecraft_active_flight_computer records which of the spacecrafts Primary Compute Elements) Tj T* 0 Tw 1.334985 Tw (\(PCE\) was active during data acquistion. This is an enumerated value, being either the character A or) Tj T* 0 Tw (character B. The character A denotes the "primary" pce and the character B denote the "backup" pce.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 711.0236 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 10 Tf 12 TL (Instrument Specific Classes:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 693.0236 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 10 Tf 12 TL (There are currently no instrument specific classes defined in this LDD.) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+14 0 obj
+<<
+/Nums [ 0 15 0 R 1 16 0 R ]
+>>
+endobj
+15 0 obj
+<<
+/S /D /St 1
+>>
+endobj
+16 0 obj
+<<
+/S /D /St 2
+>>
+endobj
+xref
+0 17
+0000000000 65535 f 
+0000000073 00000 n 
+0000000114 00000 n 
+0000000221 00000 n 
+0000000333 00000 n 
+0000000538 00000 n 
+0000000743 00000 n 
+0000000847 00000 n 
+0000001161 00000 n 
+0000001233 00000 n 
+0000001345 00000 n 
+0000001456 00000 n 
+0000001522 00000 n 
+0000007114 00000 n 
+0000007932 00000 n 
+0000007982 00000 n 
+0000008016 00000 n 
+trailer
+<<
+/ID 
+[<76f4273c807df549f5084a63f9745205><76f4273c807df549f5084a63f9745205>]
+% ReportLab generated PDF document -- digest (http://www.reportlab.com)
+
+/Info 7 0 R
+/Root 6 0 R
+/Size 17
+>>
+startxref
+8050
+%%EOF
